@@ -1,20 +1,31 @@
+
 # Pokémon Platinum Kaizo Display
 
-PlatinumKaizoDisplay is a program developed for the romhack **Pokémon Platinum Kaizo** that automatically generates images of in-game caught Pokémon and upcoming trainers. Those images refresh in real time and can be added to OBS to display the current state of the game.
+PlatinumKaizoDisplay is a program developed for the romhack **Pokémon Platinum Kaizo** that automatically retrieves game data and generates images of caught Pokémon and upcoming trainers. Those images refresh in real time and can be added to OBS to display the current state of the game.
 
 ### Layout example
 <img width="1920" alt="Layout example" src="https://github.com/user-attachments/assets/8a3cdf96-5b9c-4792-a90d-9d16bf7dccb2" />
 
 ---
 
-### Interface tabs
+### Table of contents
 
-- [Trainer](#-trainer)
-- [Boxes](#-boxes)
-- [Party](#-party)
-- [Installation](#-installation)
-- [Logs](#-logs) <br />
-- [Is this a virus ??](#-is-this-a-virus-??)
+- [How to use](#-how-to-use)
+- Interface tabs
+    - [Trainer](#-trainer)
+    - [Boxes](#-boxes)
+    - [Party](#-party)
+    - [Installation](#-installation)
+    - [Logs](#-logs)
+- [Is this a virus ??](#is-this-a-virus-)
+- [Contact](#-contact)<br />
+<br />
+
+## How to use
+
+Download then unzip the [latest overlay version](https://github.com/Sykless/PlatinumKaizoDisplay/releases) in the folder of your choice (_avoid protected folders like C:\Program Files_). Then, run PlatinumKaizoDisplay.exe. It should display the [Installation](#-installation) tab. From this point on, follow the instructions displayed on the screeen. <br />
+
+Whenever you want the images on your overlay, PlatinumKaizoDisplay.exe should be running and PlatinumKaizoDisplay.lua be attached to DeSmuME. <br />
 <br />
 
 ## Trainer
@@ -109,4 +120,3 @@ If you don't feel like trusting a random developer on the internet (good call), 
 # Contact
 - Discord : [@Sykless](https://discord.com/users/553570197202665473)
 - Twitch : [@TristanPelleteuse](https://www.twitch.tv/tristanpelleteuse)
-](https://open.spotify.com/intl-fr/track/1zqAXXA12UEVS7iDmAVeay?si=45ea475982754918)
