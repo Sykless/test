@@ -1,4 +1,3 @@
-
 # Pokémon Platinum Kaizo Display
 
 PlatinumKaizoDisplay is a program developed for the romhack **Pokémon Platinum Kaizo** that automatically generates images of in-game caught Pokémon and upcoming trainers. Those images refresh in real time and can be added to OBS to display the current state of the game.
@@ -110,3 +109,4 @@ If you don't feel like trusting a random developer on the internet (good call), 
 # Contact
 - Discord : [@Sykless](https://discord.com/users/553570197202665473)
 - Twitch : [@TristanPelleteuse](https://www.twitch.tv/tristanpelleteuse)
+](https://open.spotify.com/intl-fr/track/1zqAXXA12UEVS7iDmAVeay?si=45ea475982754918)
